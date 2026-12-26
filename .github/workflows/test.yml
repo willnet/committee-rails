@@ -67,6 +67,12 @@ jobs:
             gemfile: 'rails_8_0'
           - ruby: '4.0'
             gemfile: 'rails_8_1'
+          - ruby: '4.1'
+            gemfile: 'rails_7_2'
+          - ruby: '4.1'
+            gemfile: 'rails_8_0'
+          - ruby: '4.1'
+            gemfile: 'rails_8_1'
     env:
       BUNDLE_GEMFILE: gemfiles/${{ matrix.gemfile }}.gemfile
 
@@ -74,7 +80,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           persist-credentials: false
-      - uses: ruby/setup-ruby@7f797815d8adceb1c412e7abefdd1ab4abc47a5f # v1
+      - uses: ruby/setup-ruby@c04864c8440636611d91260c6d4f607989d5d39e # v1.351.0
         with:
           ruby-version: ${{ matrix.ruby }}
           bundler-cache: true
