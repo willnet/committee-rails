@@ -7,3 +7,5 @@ gem 'actionpack', '~> 8.0.0'
 gem 'railties', '~> 8.0.0'
 gem 'rake'
 gem 'rspec-rails'
+# Active Support 8.0 passes quirks_mode, which json 3 rejects.
+gem 'json', '< 3'
